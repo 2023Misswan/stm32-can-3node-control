@@ -1,0 +1,28 @@
+--cpu Cortex-M3
+"node_a_can_motor_temp\startup_stm32f103xb.o"
+"node_a_can_motor_temp\main.o"
+"node_a_can_motor_temp\gpio.o"
+"node_a_can_motor_temp\can.o"
+"node_a_can_motor_temp\tim.o"
+"node_a_can_motor_temp\stm32f1xx_it.o"
+"node_a_can_motor_temp\stm32f1xx_hal_msp.o"
+"node_a_can_motor_temp\stm32f1xx_hal_gpio_ex.o"
+"node_a_can_motor_temp\stm32f1xx_hal_can.o"
+"node_a_can_motor_temp\stm32f1xx_hal.o"
+"node_a_can_motor_temp\stm32f1xx_hal_rcc.o"
+"node_a_can_motor_temp\stm32f1xx_hal_rcc_ex.o"
+"node_a_can_motor_temp\stm32f1xx_hal_gpio.o"
+"node_a_can_motor_temp\stm32f1xx_hal_dma.o"
+"node_a_can_motor_temp\stm32f1xx_hal_cortex.o"
+"node_a_can_motor_temp\stm32f1xx_hal_pwr.o"
+"node_a_can_motor_temp\stm32f1xx_hal_flash.o"
+"node_a_can_motor_temp\stm32f1xx_hal_flash_ex.o"
+"node_a_can_motor_temp\stm32f1xx_hal_exti.o"
+"node_a_can_motor_temp\stm32f1xx_hal_tim.o"
+"node_a_can_motor_temp\stm32f1xx_hal_tim_ex.o"
+"node_a_can_motor_temp\system_stm32f1xx.o"
+"node_a_can_motor_temp\node_a_app.o"
+--strict --scatter "node_a_can_motor_temp\node_a_can_motor_temp.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "node_a_can_motor_temp.map" -o node_a_can_motor_temp\node_a_can_motor_temp.axf

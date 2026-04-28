@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"node_b_can_oled_key\startup_stm32f103xb.o"
+"node_b_can_oled_key\main.o"
+"node_b_can_oled_key\gpio.o"
+"node_b_can_oled_key\can.o"
+"node_b_can_oled_key\stm32f1xx_it.o"
+"node_b_can_oled_key\stm32f1xx_hal_msp.o"
+"node_b_can_oled_key\node_b_app.o"
+"node_b_can_oled_key\stm32f1xx_hal_gpio_ex.o"
+"node_b_can_oled_key\stm32f1xx_hal_can.o"
+"node_b_can_oled_key\stm32f1xx_hal.o"
+"node_b_can_oled_key\stm32f1xx_hal_rcc.o"
+"node_b_can_oled_key\stm32f1xx_hal_rcc_ex.o"
+"node_b_can_oled_key\stm32f1xx_hal_gpio.o"
+"node_b_can_oled_key\stm32f1xx_hal_dma.o"
+"node_b_can_oled_key\stm32f1xx_hal_cortex.o"
+"node_b_can_oled_key\stm32f1xx_hal_pwr.o"
+"node_b_can_oled_key\stm32f1xx_hal_flash.o"
+"node_b_can_oled_key\stm32f1xx_hal_flash_ex.o"
+"node_b_can_oled_key\stm32f1xx_hal_exti.o"
+"node_b_can_oled_key\system_stm32f1xx.o"
+"node_b_can_oled_key\oled.o"
+--strict --scatter "node_b_can_oled_key\node_b_can_oled_key.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "node_b_can_oled_key.map" -o node_b_can_oled_key\node_b_can_oled_key.axf

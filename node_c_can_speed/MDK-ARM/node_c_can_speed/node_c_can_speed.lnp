@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"node_c_can_speed\startup_stm32f103xb.o"
+"node_c_can_speed\main.o"
+"node_c_can_speed\gpio.o"
+"node_c_can_speed\can.o"
+"node_c_can_speed\tim.o"
+"node_c_can_speed\stm32f1xx_it.o"
+"node_c_can_speed\stm32f1xx_hal_msp.o"
+"node_c_can_speed\stm32f1xx_hal_gpio_ex.o"
+"node_c_can_speed\stm32f1xx_hal_can.o"
+"node_c_can_speed\stm32f1xx_hal.o"
+"node_c_can_speed\stm32f1xx_hal_rcc.o"
+"node_c_can_speed\stm32f1xx_hal_rcc_ex.o"
+"node_c_can_speed\stm32f1xx_hal_gpio.o"
+"node_c_can_speed\stm32f1xx_hal_dma.o"
+"node_c_can_speed\stm32f1xx_hal_cortex.o"
+"node_c_can_speed\stm32f1xx_hal_pwr.o"
+"node_c_can_speed\stm32f1xx_hal_flash.o"
+"node_c_can_speed\stm32f1xx_hal_flash_ex.o"
+"node_c_can_speed\stm32f1xx_hal_exti.o"
+"node_c_can_speed\stm32f1xx_hal_tim.o"
+"node_c_can_speed\stm32f1xx_hal_tim_ex.o"
+"node_c_can_speed\system_stm32f1xx.o"
+--strict --scatter "node_c_can_speed\node_c_can_speed.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "node_c_can_speed.map" -o node_c_can_speed\node_c_can_speed.axf
